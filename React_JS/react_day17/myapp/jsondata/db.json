@@ -1,0 +1,22 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Rahul",
+      "age": 22,
+      "city": "Pune"
+    },
+    {
+      "id": 2,
+      "name": "Amit",
+      "age": 23,
+      "city": "Mumbai"
+    },
+    {
+      "id": 3,
+      "name": "Sneha",
+      "age": 21,
+      "city": "Nashik"
+    }
+  ]
+}

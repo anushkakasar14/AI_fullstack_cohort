@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h2>Prime Number Check</h2>
+    <input type="number" id="num" placeholder="Enter a number">
+    <button onclick="Prime()">Check</button>
+    <p id="result"></p>
+    <script>
+        function Prime() {
+            let num = Number(document.getElementById("num").value);
+            let count = 0;
+            for (let i = 1; i <= num; i++) {
+                if (num % i == 0) {
+                    count++;
+                }
+            }
+
+            if (num <= 1) {
+                document.getElementById("result").innerHTML = "Not Prime";}
+                else if (count == 2) {
+                document.getElementById("result").innerHTML = "Prime Number";}
+                else {
+                document.getElementById("result").innerHTML = "Not Prime";}
+
+            }
+    </script>
+    
+</body>
+</html>

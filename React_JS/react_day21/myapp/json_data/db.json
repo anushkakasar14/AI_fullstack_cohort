@@ -1,0 +1,184 @@
+{
+  "users": {
+    "1": {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "age": 24,
+      "city": "Pune",
+      "role": "Frontend Developer",
+      "salary": 55000
+    },
+    "2": {
+      "id": 2,
+      "name": "Ananya Patil",
+      "email": "ananya.patil@example.com",
+      "age": 23,
+      "city": "Mumbai",
+      "role": "UI/UX Designer",
+      "salary": 50000
+    },
+    "3": {
+      "id": 3,
+      "name": "Rohan Kulkarni",
+      "email": "rohan.kulkarni@example.com",
+      "age": 27,
+      "city": "Bangalore",
+      "role": "Backend Developer",
+      "salary": 72000
+    },
+    "4": {
+      "id": 4,
+      "name": "Priya Deshmukh",
+      "email": "priya.deshmukh@example.com",
+      "age": 25,
+      "city": "Nashik",
+      "role": "Full Stack Developer",
+      "salary": 68000
+    },
+    "5": {
+      "id": 5,
+      "name": "Aditya Joshi",
+      "email": "aditya.joshi@example.com",
+      "age": 26,
+      "city": "Delhi",
+      "role": "Software Engineer",
+      "salary": 75000
+    },
+    "6": {
+      "id": 6,
+      "name": "Sneha Mehta",
+      "email": "sneha.mehta@example.com",
+      "age": 22,
+      "city": "Ahmedabad",
+      "role": "Web Developer",
+      "salary": 48000
+    },
+    "7": {
+      "id": 7,
+      "name": "Vikram Singh",
+      "email": "vikram.singh@example.com",
+      "age": 29,
+      "city": "Hyderabad",
+      "role": "DevOps Engineer",
+      "salary": 85000
+    },
+    "8": {
+      "id": 8,
+      "name": "Kavya Reddy",
+      "email": "kavya.reddy@example.com",
+      "age": 24,
+      "city": "Chennai",
+      "role": "React Developer",
+      "salary": 62000
+    },
+    "9": {
+      "id": 9,
+      "name": "Arjun Verma",
+      "email": "arjun.verma@example.com",
+      "age": 28,
+      "city": "Noida",
+      "role": "Cloud Engineer",
+      "salary": 90000
+    },
+    "10": {
+      "id": 10,
+      "name": "Isha Shah",
+      "email": "isha.shah@example.com",
+      "age": 23,
+      "city": "Surat",
+      "role": "Product Designer",
+      "salary": 52000
+    },
+    "11": {
+      "id": 11,
+      "name": "Rahul More",
+      "email": "rahul.more@example.com",
+      "age": 30,
+      "city": "Nagpur",
+      "role": "Tech Lead",
+      "salary": 110000
+    },
+    "12": {
+      "id": 12,
+      "name": "Neha Kapoor",
+      "email": "neha.kapoor@example.com",
+      "age": 25,
+      "city": "Jaipur",
+      "role": "Python Developer",
+      "salary": 65000
+    },
+    "13": {
+      "id": 13,
+      "name": "Siddharth Jain",
+      "email": "siddharth.jain@example.com",
+      "age": 27,
+      "city": "Indore",
+      "role": "AI Engineer",
+      "salary": 95000
+    },
+    "14": {
+      "id": 14,
+      "name": "Pooja Nair",
+      "email": "pooja.nair@example.com",
+      "age": 26,
+      "city": "Kochi",
+      "role": "Data Analyst",
+      "salary": 58000
+    },
+    "15": {
+      "id": 15,
+      "name": "Karan Chavan",
+      "email": "karan.chavan@example.com",
+      "age": 24,
+      "city": "Pune",
+      "role": "JavaScript Developer",
+      "salary": 60000
+    },
+    "16": {
+      "id": 16,
+      "name": "Meera Rao",
+      "email": "meera.rao@example.com",
+      "age": 28,
+      "city": "Bangalore",
+      "role": "AI Developer",
+      "salary": 88000
+    },
+    "17": {
+      "id": 17,
+      "name": "Nikhil Bhosale",
+      "email": "nikhil.bhosale@example.com",
+      "age": 23,
+      "city": "Aurangabad",
+      "role": "Frontend Developer",
+      "salary": 47000
+    },
+    "18": {
+      "id": 18,
+      "name": "Riya Gupta",
+      "email": "riya.gupta@example.com",
+      "age": 26,
+      "city": "Lucknow",
+      "role": "Mobile App Developer",
+      "salary": 70000
+    },
+    "19": {
+      "id": 19,
+      "name": "Aman Pawar",
+      "email": "aman.pawar@example.com",
+      "age": 29,
+      "city": "Thane",
+      "role": "Automation Engineer",
+      "salary": 78000
+    },
+    "20": {
+      "id": 20,
+      "name": "Tanvi Bhosale",
+      "email": "tanvi.bhosale@example.com",
+      "age": 22,
+      "city": "Kolhapur",
+      "role": "Junior Developer",
+      "salary": 42000
+    }
+  }
+}

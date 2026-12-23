@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Ascending and Descending Order</h3>
+
+<input type="text" id="num" placeholder="5, 2, 8, 1">
+<button onclick="sortNum()">Sort</button>
+
+<p id="result"></p>
+
+<script>
+function sortNum() {
+
+    let arr = document.getElementById("num").value.split(",");
+    for (let i = 0; i < arr.length; i++) {
+        arr[i] = Number(arr[i]);
+    }
+    for (let i = 0; i < arr.length; i++) {
+        for (let j = i + 1; j < arr.length; j++) {
+
+            if (arr[i] > arr[j]) {
+                let temp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = temp;
+            }
+
+        }
+    }
+
+    let asc = arr.join(", ");
+    let desc = "";
+
+    for (let i = arr.length - 1; i >= 0; i--) {
+        desc += arr[i] + " ";
+    }
+
+    document.getElementById("result").innerHTML =
+        "Ascending: " + asc +
+        "<br>Descending: " + desc;
+}
+</script>
+
+</body>
+</html>

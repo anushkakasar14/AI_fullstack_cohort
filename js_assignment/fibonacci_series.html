@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Fibonacci Series</h3>
+<!-- The Fibonacci series is a sequence where each new number is the sum of the previous two numbers. -->
+
+<!-- Enter number of terms -->
+<input type="number" id="num" placeholder="Enter a number">
+
+<button onclick="check()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function check() {
+
+    // Get input from user
+    let n = Number(document.getElementById("num").value);
+
+    // First two numbers
+    let a = 0;
+    let b = 1;
+    let series = "";
+
+    // Repeat n times
+    for (let i = 1; i <= n; i++) {
+
+        // Add number to series
+        series = series + a + " ";
+
+        // Calculate next number
+        let c = a + b;
+
+        // Update numbers
+        a = b;
+        b = c;
+    }
+
+    // Display the series
+    document.getElementById("result").innerHTML = series;
+}
+</script>
+
+</body>
+</html>
